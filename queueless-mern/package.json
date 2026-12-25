@@ -1,0 +1,2 @@
+{"name":"queueless-mern","version":"2.0.0","scripts":{"build":"vite build client","start":"node server.js","seed":"node seed.js"},"engines":{"node":">=22.13"},
+"dependencies":{"express":"^5.1.0","mongoose":"^8.9.0","qrcode":"^1.5.4","socket.io":"^4.8.1","socket.io-client":"^4.8.1","react":"^18.3.1","react-dom":"^18.3.1","vite":"^6.4.1","@vitejs/plugin-react":"^4.3.4"}}
